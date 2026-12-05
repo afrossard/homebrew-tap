@@ -6,8 +6,10 @@ class ActualBudgetTransformer < Formula
   license "Unlicense"
 
   bottle do
-    root_url "https://github.com/afrossard/homebrew-tap/releases/download/actual-budget-transformer-0.5.0"
-    sha256 cellar: :any_skip_relocation, all: "92b5c8ab7769bf19fc642a565791227dc2cd8b4e1b761bcae4951c289c439e36"
+    root_url "https://ghcr.io/v2/afrossard/tap"
+    rebuild 1
+    manifest_sha256 "9562b77392e13ae632a14d60d67c31b1c0f03f04b22e3eae00153b1f26a91cf7"
+    sha256 cellar: :any_skip_relocation, all: "190a9e455878070d5c2f405ab75024d3381d9db81cd147ec7d2ab73702075450"
   end
 
   def install

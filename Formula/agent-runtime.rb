@@ -6,8 +6,10 @@ class AgentRuntime < Formula
   license "Unlicense"
 
   bottle do
-    root_url "https://github.com/afrossard/homebrew-tap/releases/download/agent-runtime-5.2.0"
-    sha256 cellar: :any_skip_relocation, all: "896879be24b6b71efb5291586e6b5e7265987f6b5ac0a800c0c2c9e78280ecd6"
+    root_url "https://ghcr.io/v2/afrossard/tap"
+    rebuild 1
+    manifest_sha256 "53902eedb1808b4d22237393fd1943dee8476289b89abc1862b507d75a79e4c9"
+    sha256 cellar: :any_skip_relocation, all: "c5425fa49cffeca93b0a1bd19fb70466af522987b9bb7a9c1db7eb0d5c20047c"
   end
 
   def install
