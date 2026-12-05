@@ -18,6 +18,21 @@ brew install afrossard/tap/agent-runtime
 brew install afrossard/tap/actual-budget-transformer
 ```
 
+Homebrew refuses to load a formula from a tap you have not trusted.
+Installing by full name, as above, taps this repo and trusts that formula in one step.
+To install by short name after `brew tap afrossard/tap`, trust the tap first:
+
+```sh
+brew trust afrossard/tap
+```
+
+In a Brewfile, mark the tap as trusted:
+
+```ruby
+tap "afrossard/tap", trusted: true
+brew "agent-runtime"
+```
+
 `brew upgrade` picks up new releases automatically.
 Renovate's `homebrew` manager bumps each formula whenever its source repo tags a new version, by downloading the new release tarball and recomputing its checksum.
 No CI job or cross-repo credential is involved in that bump; it runs entirely as a Renovate PR against this repo.
