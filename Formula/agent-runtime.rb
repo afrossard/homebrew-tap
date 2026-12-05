@@ -5,6 +5,13 @@ class AgentRuntime < Formula
   sha256 "9ab9392e9f404c098247af7927db304f3ca5db7aae7cddc53353f21bcc312ed4"
   license "Unlicense"
 
+  bottle do
+    root_url "https://ghcr.io/v2/afrossard/tap"
+    rebuild 1
+    manifest_sha256 "53902eedb1808b4d22237393fd1943dee8476289b89abc1862b507d75a79e4c9"
+    sha256 cellar: :any_skip_relocation, all: "c5425fa49cffeca93b0a1bd19fb70466af522987b9bb7a9c1db7eb0d5c20047c"
+  end
+
   def install
     libexec.install "scripts/launch-agent-runtime"
     libexec.install "scripts/cleanup-agent-sessions"
