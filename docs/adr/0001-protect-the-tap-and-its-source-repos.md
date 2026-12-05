@@ -19,9 +19,11 @@ Everything else here still holds.
 - **Stale bottles become a required check.**
   A job named `stale-bottle` in `test.yml` with no path filter fails when `formulas-needing-bottle.sh` prints anything, and `bottle.yml` stops committing to `main`.
 - **Required checks per repo:**
-  - `homebrew-tap`: `bats`, `stale-bottle`, `tap-syntax`, `zizmor` and `pr-title-lint`.
+  - `homebrew-tap`: `bats`, `tap-syntax`, `zizmor`, `pr-title-lint`, `published-bottle`, `test-bot (ubuntu-latest)` and `test-bot (ubuntu-24.04-arm)`, since ADR 0002 replaced `stale-bottle`.
   - `container-base`: `format`, `scripts`, `host-scripts`, `pr-title-lint` and `zizmor`.
   - `actual-budget-transformer`: `pr-title-lint`, `typescript`, `node-follows-actual`, `container` and `zizmor`.
+  - Every required check is tied to GitHub Actions with `integration_id: 15368` ([issue #30](https://github.com/afrossard/homebrew-tap/issues/30)).
+    Without it, GitHub accepts a status of that name from any source, and the Renovate App's `statuses: write` could turn a required check green without the job running.
   - Path-filtered jobs cannot be required, because they stay pending forever on PRs they skip.
     That excludes `bottle`, `agent-image` and `dev-image`.
 - **Scanners:** zizmor at `min-severity: high` on all three repos, and a `tap-syntax` job running `brew test-bot --only-tap-syntax` on the tap.
