@@ -5,11 +5,6 @@ class ActualBudgetTransformer < Formula
   sha256 "612d0f4a9e4ab1e2e0670556c7a022dd1f9711b5be8e8fdb420fbe4d247719ee"
   license "Unlicense"
 
-  bottle do
-    root_url "https://github.com/afrossard/homebrew-tap/releases/download/actual-budget-transformer-0.5.0"
-    sha256 cellar: :any_skip_relocation, all: "92b5c8ab7769bf19fc642a565791227dc2cd8b4e1b761bcae4951c289c439e36"
-  end
-
   def install
     bin.install "scripts/abt-import"
   end
