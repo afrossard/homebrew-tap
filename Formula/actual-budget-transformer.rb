@@ -1,15 +1,14 @@
 class ActualBudgetTransformer < Formula
   desc "Launcher for the bank statement import CLI (afrossard/actual-budget-transformer)"
   homepage "https://github.com/afrossard/actual-budget-transformer"
-  url "https://github.com/afrossard/actual-budget-transformer/archive/refs/tags/0.5.0.tar.gz"
-  sha256 "612d0f4a9e4ab1e2e0670556c7a022dd1f9711b5be8e8fdb420fbe4d247719ee"
+  url "https://github.com/afrossard/actual-budget-transformer/releases/download/0.6.0/actual-budget-transformer-0.6.0.tar.gz"
+  sha256 "554de503b6c538111c6c518369b856739b2ab60078d88660f38fa9813a8c3b2c"
   license "Unlicense"
 
   bottle do
     root_url "https://ghcr.io/v2/afrossard/tap"
-    rebuild 1
-    manifest_sha256 "9562b77392e13ae632a14d60d67c31b1c0f03f04b22e3eae00153b1f26a91cf7"
-    sha256 cellar: :any_skip_relocation, all: "190a9e455878070d5c2f405ab75024d3381d9db81cd147ec7d2ab73702075450"
+    manifest_sha256 "c0c9cd7d539ee2be8b4c1749ca970bc67863e429c5632fe41774795ad84e226a"
+    sha256 cellar: :any_skip_relocation, all: "5e30e6e04ab04b0f574fe867c8aceb5828ad4737c2153ef3392f8be760dbf4c5"
   end
 
   def install
@@ -38,7 +37,8 @@ class ActualBudgetTransformer < Formula
 
     system bin/"abt-import", "--help"
     args = (testpath/"msb-args").read
-    assert_match "ghcr.io/afrossard/actual-budget-transformer:#{version}\n", args
+    # The release asset pins the image by digest (ADR 0008 in the source repo).
+    assert_match %r{^ghcr\.io/afrossard/actual-budget-transformer:#{Regexp.escape(version.to_s)}@sha256:\h{64}$}, args
     assert_match "--help\n", args
   end
 end
