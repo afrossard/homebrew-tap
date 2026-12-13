@@ -7,9 +7,8 @@ class ActualBudgetTransformer < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/afrossard/tap"
-    rebuild 1
-    manifest_sha256 "9562b77392e13ae632a14d60d67c31b1c0f03f04b22e3eae00153b1f26a91cf7"
-    sha256 cellar: :any_skip_relocation, all: "190a9e455878070d5c2f405ab75024d3381d9db81cd147ec7d2ab73702075450"
+    manifest_sha256 "c0c9cd7d539ee2be8b4c1749ca970bc67863e429c5632fe41774795ad84e226a"
+    sha256 cellar: :any_skip_relocation, all: "5e30e6e04ab04b0f574fe867c8aceb5828ad4737c2153ef3392f8be760dbf4c5"
   end
 
   def install
