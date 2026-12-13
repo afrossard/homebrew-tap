@@ -7,9 +7,8 @@ class AgentRuntime < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/afrossard/tap"
-    rebuild 1
-    manifest_sha256 "53902eedb1808b4d22237393fd1943dee8476289b89abc1862b507d75a79e4c9"
-    sha256 cellar: :any_skip_relocation, all: "c5425fa49cffeca93b0a1bd19fb70466af522987b9bb7a9c1db7eb0d5c20047c"
+    manifest_sha256 "92899086d74fbe09f9d29bc8636ac912f1ae4927b08aa371ed326aca5223bd36"
+    sha256 cellar: :any_skip_relocation, all: "0d6716bb39f0448c3645d1055fb2d5c40d1c4de945a4aa082dbb69360fb9e97c"
   end
 
   def install
