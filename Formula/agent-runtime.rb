@@ -1,15 +1,14 @@
 class AgentRuntime < Formula
   desc "Launcher and cleanup script for the agent runtime (afrossard/container-base)"
   homepage "https://github.com/afrossard/container-base"
-  url "https://github.com/afrossard/container-base/releases/download/5.2.0/container-base-5.2.0.tar.gz"
-  sha256 "9ab9392e9f404c098247af7927db304f3ca5db7aae7cddc53353f21bcc312ed4"
+  url "https://github.com/afrossard/container-base/releases/download/5.2.1/container-base-5.2.1.tar.gz"
+  sha256 "cc4d40d4d2166fc2f1fa1b415997bb78cdfcb6b2e02aad5517e3ca25149c7c3b"
   license "Unlicense"
 
   bottle do
     root_url "https://ghcr.io/v2/afrossard/tap"
-    rebuild 1
-    manifest_sha256 "53902eedb1808b4d22237393fd1943dee8476289b89abc1862b507d75a79e4c9"
-    sha256 cellar: :any_skip_relocation, all: "c5425fa49cffeca93b0a1bd19fb70466af522987b9bb7a9c1db7eb0d5c20047c"
+    manifest_sha256 "92899086d74fbe09f9d29bc8636ac912f1ae4927b08aa371ed326aca5223bd36"
+    sha256 cellar: :any_skip_relocation, all: "0d6716bb39f0448c3645d1055fb2d5c40d1c4de945a4aa082dbb69360fb9e97c"
   end
 
   def install
