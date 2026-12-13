@@ -1,8 +1,8 @@
 class AgentRuntime < Formula
   desc "Launcher and cleanup script for the agent runtime (afrossard/container-base)"
   homepage "https://github.com/afrossard/container-base"
-  url "https://github.com/afrossard/container-base/releases/download/5.2.0/container-base-5.2.0.tar.gz"
-  sha256 "9ab9392e9f404c098247af7927db304f3ca5db7aae7cddc53353f21bcc312ed4"
+  url "https://github.com/afrossard/container-base/releases/download/5.2.1/container-base-5.2.1.tar.gz"
+  sha256 "cc4d40d4d2166fc2f1fa1b415997bb78cdfcb6b2e02aad5517e3ca25149c7c3b"
   license "Unlicense"
 
   bottle do
