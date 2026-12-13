@@ -38,7 +38,8 @@ class ActualBudgetTransformer < Formula
 
     system bin/"abt-import", "--help"
     args = (testpath/"msb-args").read
-    assert_match "ghcr.io/afrossard/actual-budget-transformer:#{version}\n", args
+    # The release asset pins the image by digest (ADR 0008 in the source repo).
+    assert_match %r{^ghcr\.io/afrossard/actual-budget-transformer:#{Regexp.escape(version.to_s)}@sha256:\h{64}$}, args
     assert_match "--help\n", args
   end
 end
