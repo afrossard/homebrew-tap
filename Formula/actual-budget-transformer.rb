@@ -1,8 +1,8 @@
 class ActualBudgetTransformer < Formula
   desc "Launcher for the bank statement import CLI (afrossard/actual-budget-transformer)"
   homepage "https://github.com/afrossard/actual-budget-transformer"
-  url "https://github.com/afrossard/actual-budget-transformer/archive/refs/tags/0.5.0.tar.gz"
-  sha256 "612d0f4a9e4ab1e2e0670556c7a022dd1f9711b5be8e8fdb420fbe4d247719ee"
+  url "https://github.com/afrossard/actual-budget-transformer/releases/download/0.6.0/actual-budget-transformer-0.6.0.tar.gz"
+  sha256 "554de503b6c538111c6c518369b856739b2ab60078d88660f38fa9813a8c3b2c"
   license "Unlicense"
 
   bottle do
